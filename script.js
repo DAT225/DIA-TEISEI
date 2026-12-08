@@ -1,6 +1,6 @@
 
 // ======================================
-// LUMAYA — CATALOGUE LITTÉRAIRE
+// DIA TEISEI — CATALOGUE LITTÉRAIRE
 // ======================================
 
 

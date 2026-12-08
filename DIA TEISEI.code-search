@@ -1,0 +1,41 @@
+# Query: DIA TEISEI
+# ContextLines: 1
+
+9 results - 3 files
+
+index.html:
+    8  
+    9:     <meta name="description" content="DIA TEISEI, une plateforme littéraire internationale pour lire, écrire et partager des histoires.">
+   10  
+   11:     <title>DIA TEISEI | Un monde. Mille histoires.</title>
+   12  
+
+   18      <header class="site-header">
+   19:         <a href="#" class="logo">DIA TEISEI</a>
+   20  
+
+   38  
+   39:             <p class="subtitle">BIENVENUE DANS L'UNIVERS DIA TEISEI</p>
+   40  
+
+   48              <a href="#decouvrir" class="hero-button">
+   49:                 Explorer DIA TEISEI
+   50              </a>
+
+  187      <footer>
+  188:         <p>© 2026 DIA TEISEI. Un monde. Mille histoires.</p>
+  189      </footer>
+
+script.js:
+  2  // ======================================
+  3: // DIA TEISEI — CATALOGUE LITTÉRAIRE
+  4  // ======================================
+
+style.css:
+    2  /* ==========================================
+    3:    DIA TEISEI — IDENTITÉ VISUELLE
+    4     Univers littéraire futuriste
+
+  478  /* =====================================
+  479:    DIA TEISEI — NOUVELLES FONCTIONNALITÉS
+  480  ===================================== */
