@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="LUMAYA, une plateforme littéraire internationale pour lire, écrire et partager des histoires.">
+
+    <title>LUMAYA | Un monde. Mille histoires.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="#" class="logo">LUMAYA</a>
+
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#tendances">Tendances</a>
+            <a href="#nouveautes">Nouveautés</a>
+            <a href="#decouvrir">Découvrir</a>
+            <a href="#bibliotheque">Bibliothèque</a>
+            <a href="#ecrire">Écrire</a>
+        </nav>
+
+        <a href="#connexion" class="login">Connexion</a>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+
+        <section class="hero">
+
+            <p class="subtitle">BIENVENUE DANS L'UNIVERS LUMAYA</p>
+
+            <h1>Chaque histoire mérite d'être racontée.</h1>
+
+            <p class="description">
+                Découvrez des histoires extraordinaires,
+                partagez vos émotions et donnez vie à votre imagination.
+            </p>
+
+            <a href="#decouvrir" class="hero-button">
+                Explorer LUMAYA
+            </a>
+
+        </section>
+
+
+        <!-- TENDANCES -->
+
+        <section id="tendances" class="stories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">À LIRE EN CE MOMENT</span>
+                    <h2>Les tendances</h2>
+                    <p>Les histoires à découvrir absolument.</p>
+                </div>
+            </div>
+
+            <div id="trendingContainer" class="story-grid"></div>
+
+        </section>
+
+
+        <!-- NOUVEAUTÉS -->
+
+        <section id="nouveautes" class="stories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">FRAÎCHEMENT PUBLIÉ</span>
+                    <h2>Les nouveautés</h2>
+                    <p>De nouveaux univers vous attendent.</p>
+                </div>
+            </div>
+
+            <div id="newStoriesContainer" class="story-grid"></div>
+
+        </section>
+
+
+        <!-- CATALOGUE -->
+
+        <section id="decouvrir" class="stories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">EXPLOREZ L'UNIVERS LITTÉRAIRE</span>
+                    <h2>Découvrez nos histoires</h2>
+                    <p>Votre prochain univers vous attend.</p>
+                </div>
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Rechercher un titre, un genre..."
+                aria-label="Rechercher une histoire"
+            >
+
+            <div class="filters">
+                <button type="button" data-genre="Tous">Tout</button>
+                <button type="button" data-genre="Romance">Romance</button>
+                <button type="button" data-genre="Drame">Drame</button>
+                <button type="button" data-genre="Fantastique">Fantastique</button>
+                <button type="button" data-genre="Thriller">Thriller</button>
+                <button type="button" data-genre="Littérature africaine">Littérature africaine</button>
+                <button type="button" data-genre="Science-fiction">Science-fiction</button>
+                <button type="button" data-genre="Policier">Policier</button>
+                <button type="button" data-genre="Poésie">Poésie</button>
+                <button type="button" data-genre="Développement personnel">Développement personnel</button>
+                <button type="button" data-genre="Horreur">Horreur</button>
+                <button type="button" data-genre="Aventure">Aventure</button>
+                <button type="button" data-genre="Jeunesse">Jeunesse</button>
+            </div>
+
+            <p id="storyCount" class="story-count"></p>
+
+            <div id="storyContainer" class="story-grid"></div>
+
+        </section>
+
+
+        <!-- BIBLIOTHÈQUE -->
+
+        <section id="bibliotheque" class="library">
+
+            <span class="section-label">VOTRE ESPACE PERSONNEL</span>
+            <h2>Votre bibliothèque</h2>
+
+            <p>
+                Retrouvez ici vos histoires préférées et vos prochaines lectures.
+            </p>
+
+            <p class="coming-soon">Votre bibliothèque personnelle arrive bientôt.</p>
+
+        </section>
+
+
+        <!-- ESPACE ÉCRIVAIN -->
+
+        <section id="ecrire" class="writing">
+
+            <span class="section-label">DEVENEZ AUTEUR</span>
+            <h2>Votre imagination a sa place ici.</h2>
+
+            <p>
+                Écrivez, publiez et partagez vos histoires avec des lecteurs du monde entier.
+            </p>
+
+            <p class="coming-soon">L'espace de publication arrive bientôt.</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FENÊTRE D'APERÇU -->
+
+    <dialog id="storyDialog" class="story-dialog">
+
+        <button
+            type="button"
+            id="closeDialog"
+            class="dialog-close"
+            aria-label="Fermer"
+        >×</button>
+
+        <span id="dialogGenre" class="section-label"></span>
+
+        <h2 id="dialogTitle"></h2>
+
+        <p id="dialogDescription"></p>
+
+        <div id="dialogExcerpt" class="dialog-excerpt"></div>
+
+    </dialog>
+
+
+    <footer>
+        <p>© 2026 LUMAYA. Un monde. Mille histoires.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

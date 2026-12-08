@@ -1,0 +1,665 @@
+
+/* ==========================================
+   LUMAYA — IDENTITÉ VISUELLE
+   Univers littéraire futuriste
+   ========================================== */
+
+/* 1. BASE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #493D35;
+    background: #F7F4EF;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+/* 2. CONTENEUR GÉNÉRAL */
+
+main {
+    width: 100%;
+}
+
+section {
+    scroll-margin-top: 110px;
+}
+
+/* 3. NAVIGATION */
+
+.site-header {
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    width: calc(100% - 40px);
+    max-width: 1400px;
+    min-height: 76px;
+    margin: 12px auto;
+    padding: 15px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background: rgba(255,255,255,0.72);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 24px;
+    box-shadow: 0 8px 30px rgba(73,61,53,0.07);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #493D35;
+    white-space: nowrap;
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.site-header nav a {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #6A5B50;
+    transition: color 0.3s ease;
+}
+
+.site-header nav a:hover {
+    color: #B18A5B;
+}
+
+.login {
+    padding: 11px 22px;
+    border-radius: 30px;
+    background: #493D35;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.login:hover {
+    background: #A67C52;
+    transform: translateY(-2px);
+}
+
+/* 4. ACCUEIL */
+
+.hero {
+    min-height: 490px;
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 100px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border-radius: 35px;
+    background:
+        radial-gradient(circle at 50% 0%,
+        rgba(255,255,255,0.95),
+        transparent 60%),
+        linear-gradient(135deg, #F1E7DA, #E8D9C8);
+
+    animation: apparition 0.9s ease both;
+}
+
+.subtitle {
+    margin-bottom: 22px;
+    color: #A67C52;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    max-width: 850px;
+    margin-bottom: 22px;
+    font-size: clamp(36px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: normal;
+}
+
+.description {
+    max-width: 600px;
+    margin-bottom: 32px;
+    color: #76685D;
+    font-size: 17px;
+}
+
+.hero-button {
+    padding: 15px 30px;
+    border-radius: 30px;
+    background: #493D35;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background: #A67C52;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(73,61,53,0.16);
+}
+
+/* 5. SECTIONS */
+
+.stories,
+.library,
+.writing {
+    width: calc(100% - 50px);
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 65px 45px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,0.68);
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 30px;
+
+    box-shadow: 0 12px 35px rgba(73,61,53,0.05);
+}
+
+.stories h2,
+.library h2,
+.writing h2 {
+    margin-bottom: 12px;
+    font-size: 34px;
+    font-weight: normal;
+}
+
+.stories > p,
+.library > p,
+.writing > p {
+    color: #827367;
+    font-size: 16px;
+}
+
+/* 6. RECHERCHE */
+
+#searchInput {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 30px auto;
+
+    padding: 16px 22px;
+
+    border: 1px solid #E4D8CA;
+    border-radius: 30px;
+    outline: none;
+
+    background: rgba(255,255,255,0.85);
+    color: #493D35;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+#searchInput:focus {
+    border-color: #A67C52;
+    box-shadow: 0 0 0 4px rgba(166,124,82,0.10);
+}
+
+/* 7. FILTRES */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 25px auto 40px;
+}
+
+.filters button {
+    padding: 10px 19px;
+
+    border: 1px solid #D8C7B2;
+    border-radius: 30px;
+
+    background: transparent;
+    color: #625247;
+
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+
+    transition: 0.3s ease;
+}
+
+.filters button:hover,
+.filters button.active {
+    background: #493D35;
+    color: white;
+    border-color: #493D35;
+    transform: translateY(-2px);
+}
+
+/* 8. GRILLE DES HISTOIRES */
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    text-align: left;
+}
+
+.story-item {
+    min-width: 0;
+    padding: 25px;
+
+    background: rgba(255,255,255,0.85);
+    border: 1px solid #F0E9E0;
+    border-radius: 23px;
+
+    box-shadow: 0 8px 25px rgba(73,61,53,0.05);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.story-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(73,61,53,0.11);
+}
+
+/* Couverture sans image */
+
+.story-cover {
+    height: 130px;
+    margin-bottom: 20px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 17px;
+    background: linear-gradient(135deg, #F1E8DC, #E5D5C3);
+
+    color: #A67C52;
+    font-size: 43px;
+}
+
+.story-item .genre {
+    color: #A67C52;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.story-item h3 {
+    margin: 12px 0;
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.story-item p {
+    color: #827367;
+    font-size: 14px;
+}
+
+.story-item .price {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 7px 14px;
+
+    border-radius: 20px;
+    background: #E1EBDD;
+    color: #426344;
+
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+}
+
+.story-item .price.premium {
+    background: #F0E1CA;
+    color: #805522;
+}
+
+/* 9. ANIMATION */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 10. PIED DE PAGE */
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    color: #827367;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* 11. TABLETTES */
+
+@media (max-width: 950px) {
+    .site-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .story-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        margin: 25px;
+    }
+}
+
+/* 12. TÉLÉPHONES */
+
+@media (max-width: 600px) {
+    .site-header {
+        width: calc(100% - 20px);
+        top: 5px;
+        margin: 8px auto;
+        padding: 17px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .site-header nav {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .site-header nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 420px;
+        margin: 18px 10px;
+        padding: 65px 20px;
+        border-radius: 25px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .stories,
+    .library,
+    .writing {
+        width: calc(100% - 20px);
+        margin: 20px auto;
+        padding: 40px 18px;
+        border-radius: 23px;
+    }
+
+    .stories h2,
+    .library h2,
+    .writing h2 {
+        font-size: 27px;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .filters {
+        gap: 8px;
+    }
+
+    .filters button {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+}
+
+/* 13. ACCESSIBILITÉ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =====================================
+   LUMAYA — NOUVELLES FONCTIONNALITÉS
+===================================== */
+
+/* Titres des sections */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.section-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #A67C52;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Informations des cartes */
+
+.story-card-info {
+    width: 100%;
+}
+
+.story-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.story-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.trending-badge {
+    background: #F3E3CE;
+    color: #94652F;
+}
+
+.new-badge {
+    background: #E1EBDD;
+    color: #426344;
+}
+
+.story-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+/* Bouton découvrir */
+
+.read-button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 20px;
+    background: #493D35;
+    color: white;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.read-button:hover {
+    background: #A67C52;
+    transform: translateY(-2px);
+}
+
+/* Nombre d'histoires */
+
+.story-count {
+    margin: 0 0 20px;
+    color: #827367;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-align: left;
+}
+
+/* Aucun résultat */
+
+.empty-message {
+    grid-column: 1 / -1;
+    padding: 30px;
+    color: #827367;
+    text-align: center;
+}
+
+/* Fenêtre d'aperçu */
+
+.story-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(90%, 600px);
+    max-height: 85vh;
+    margin: auto;
+    padding: 40px;
+    overflow-y: auto;
+
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 28px;
+
+    background: rgba(255,255,255,0.96);
+    color: #493D35;
+
+    box-shadow: 0 25px 80px rgba(0,0,0,0.18);
+}
+
+.story-dialog[open] {
+    animation: apparition 0.3s ease both;
+}
+
+.story-dialog::backdrop {
+    background: rgba(42,35,30,0.45);
+    backdrop-filter: blur(6px);
+}
+
+.story-dialog h2 {
+    margin: 12px 0;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.story-dialog p {
+    color: #827367;
+}
+
+.dialog-excerpt {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #E9DED2;
+    line-height: 1.9;
+}
+
+.dialog-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+    background: #F1E8DC;
+    color: #493D35;
+
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.coming-soon {
+    margin-top: 22px;
+    color: #A67C52;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* Téléphones */
+
+@media (max-width: 600px) {
+    .story-dialog {
+        padding: 30px 22px;
+    }
+
+    .story-dialog h2 {
+        font-size: 25px;
+    }
+
+    .section-heading {
+        margin-bottom: 22px;
+    }
+}
